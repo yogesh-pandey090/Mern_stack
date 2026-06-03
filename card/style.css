@@ -1,0 +1,31 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    padding: 2rem;
+    background-color: aquamarine;
+}
+.card{
+    border: 3px solid black;
+    border-radius: 5px;
+    background-color: rgb(251, 254, 255); 
+    height: 50vh;
+    width: 42vh;
+    padding: 0.5rem;
+}
+.img{
+    border-radius: 6px;
+    border: 1px solid gray;
+    height: 25vh;
+    width: 40vh;
+    
+}
+button{
+    background-color: black;
+    color: aliceblue;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: end;
+
+}
+
